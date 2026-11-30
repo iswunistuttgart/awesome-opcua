@@ -243,6 +243,7 @@ _Tools to create OPC UA Information Models._
 - [UML2OPCUA](https://github.com/model-UA/papyrus-opcua-plugin) - Papyrus plugin to model OPC UA Information models with Papyrus
 - `deprecated` [FreeOpcUa/opcua-modeler](https://github.com/FreeOpcUa/opcua-modeler) - Free OPC UA Modeler is a tool for designing OPC UA address spaces [GPL-3.0]
 - [NodeDoc](https://github.com/software-competence-center-hagenberg/NodeDoc/) - Tool for documentation and comparing nodesets [MIT]
+- [OPC UA NodeSet Linker](https://github.com/AndreasHeine/opcua-nodeset-linker) A semantic dependency linker and tree shaker for OPC UA Information Models. [Apache-2.0]
 
 ### Monitoring Tools
 
