@@ -38,6 +38,7 @@ See the [official OPC Foundation site](https://opcfoundation.org/about/opc-techn
       - [Test Clients](#test-clients)
       - [Modelling Tools](#modelling-tools)
       - [Monitoring Tools](#monitoring-tools)
+      - [Discovery and Certificate Management](#discovery-and-certificate-management)
       - [Online Tools](#online-tools)
       - [SimulationServer](#server-simulations)
       - [Server and Client examples](#server-and-client-applications)
@@ -136,7 +137,7 @@ _SDKs to create OPC UA components._
 - [OPC UA SDK/Toolkit für Embedded-Geräte](https://industrial.softing.com/de/produkte/opc-ua-and-opc-classic-sdks/uatoolkit-embedded.html) - C implementation for Server/Client and Pub/Sub [Commercial]
 - [Prosys OPC UA C/C++ SDKs](https://www.prosysopc.com/products/opc-ua-cplusplus-sdk/) - Server/Client proprietary [Commercial]
 - [Unified Automation C/C++ SDKs](https://www.unified-automation.com/products/sdk-overview/choose-sdk.html) - Server/Client proprietary [Commercial]
-- [NodesetLoader](https://github.com/matkonnerth/nodesetLoader) - Library for importing nodesets in xml schema, add nodeset import to open62541 [MPL-2.0]
+- [NodesetLoader](https://github.com/open62541/open62541-nodeset-loader) - Library for importing nodesets in xml schema, add nodeset import to open62541 [MPL-2.0]
 
 #### C++
 
@@ -228,6 +229,7 @@ _Test Clients to check server implementations manually._
 - [OPC UA Test tool](https://github.com/matkonnerth/opcuatesttool) - Automate OPC UA server performance testing
 - [OPC UA Vulnerability Scanner - OpalOPC](https://opalopc.com/) - A vulnerability scanner for OPC UA applications. [GPL-3.0]
 - [opcilloscope](https://github.com/SquareWaveSystems/opcilloscope) - Lightweight, cross-platform terminal-based OPC UA client with real-time oscilloscope view. Keyboard and mouse friendly. [MIT]
+- [Voltrus OPC UA Explorer](https://github.com/VoltrusID/voltrus-explorers/tree/main/apps/opcua-explorer) - macOS client to browse, read, subscribe, trend and write, plus a local OPC UA server with device templates. [GPL-3.0]
 
 ### Modelling Tools
 
@@ -245,6 +247,13 @@ _Tools to create OPC UA Information Models._
 ### Monitoring Tools
 
 - [prometheus_asyncua_exporter](https://github.com/ainglessi/prometheus_asyncua_exporter) - OPC UA exporter for Prometheus [Apache-2.0]
+- [TrailSource](https://github.com/RainerGewalt/trailsource) - Read-only adapter that records OPC UA values, address-space changes and connection gaps as hash-chained records and publishes them over MQTT. [Apache-2.0]
+
+### Discovery and Certificate Management
+
+_Global Discovery Servers (OPC UA Part 12) and tools to manage X.509 certificates and trust lists across a fleet of OPC UA applications._
+
+- [OPC UA GDS by Sterfive](https://www.sterfive.com/en/product/opcua-gds) - Conformant OPC UA Part 12 Global Discovery Server that automates the X.509 certificate lifecycle (issuance, renewal, trust list and CRL distribution, revocation) across a fleet in both PULL and PUSH modes. Pluggable CA backends (built-in, step-ca, HashiCorp Vault, Microsoft ADCS, EJBCA), Docker-native, admin web UI with audit log; supports IEC 62443 / NIS2 compliance efforts. Built by the node-opcua maintainers. [Commercial] (free demo mode)
 
 ### Online Tools
 
@@ -253,6 +262,14 @@ _Tools available online to help with OPC UA components or Information Models._
 - [OPC UA NodeSet Validator](https://apps.opcfoundation.org/NodeSetValidator/) - Check NodeSet XML Files against Word Documents following the OPC Foundation Specification Template.
 - [OPC UA CloudViewer](https://cloudviewer.umati.app/) - Make the XML NodeSets browsable, by DigitalTwinConsortium ([Source](https://github.com/digitaltwinconsortium/UA-CloudViewer)).
 - [OPC UA for Cloud Library](https://uacloudlibrary.opcfoundation.org/) - OPC UA Information Model database with a REST and GraphQL interface ([Source](https://github.com/OPCFoundation/UA-CloudLibrary))
+
+
+### Certificate and Trust Management
+
+_Tools for managing OPC UA application certificates, trust relationships, and certificate lifecycles._
+
+* [Trustpoint](https://github.com/Trustpoint-Project/trustpoint) - Open-source PKI and machine identity management platform for industrial environments, supporting OPC UA GDS Push, automated certificate enrollment and renewal, trust management, and integration with existing PKI systems. [MIT]
+
 
 ## Server Simulations
 
@@ -292,6 +309,7 @@ _Implementations of server and client applications and other examples._
 - [convertersystems/opc-ua-samples](https://github.com/convertersystems/opc-ua-samples) - Sample HMIs using OPC Unified Architecture (OPC UA) and Visual Studio. [MIT]
 - [opcua-machinery-client](https://github.com/AndreasHeine/opcua-machinery-client) - Client example showcaseing the OPC UA for Machinery from a data consumer perspective. [MIT]
 - [OPC UA MCP Server](https://github.com/IndustriAgents/OPCUA-MCP) - Local MCP bridge for browsing OPC UA nodes, reading live values and history, and monitoring subscriptions, events and alarms. [MIT]
+- [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA in a single Rust binary: OPC UA, Modbus, S7, EtherNet/IP, DNP3 and BACnet/IP drivers, historian, dashboards and alarms. [AGPL-3.0]
 
 ## Gateways (OPC Classic)
 
