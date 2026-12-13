@@ -333,6 +333,8 @@ coming soon
 - `depublished` ~~[Visualizing OPC UA Information Model using Graphviz](https://opcua.rocks/visualizing-opc-ua-information-model-using-graphviz/) - Tutorial on how to use Graphviz to visualize OPC UA Information Models.~~
 - (WIP) [OPC UA Tutorials](https://github.com/AndreasHeine/opcua-tutorial) - Tutorial for [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio)
 
+- [OPC UA in .NET: C# Tutorial for PLC and SCADA](https://pkey.info/knowledge-base/opc-ua-tutorial-dotnet/) - Practical guide to connecting a .NET client to an OPC UA server and working with industrial data.
+
 ## Contribute
 
 Contributions are welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
