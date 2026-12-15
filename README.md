@@ -230,6 +230,7 @@ _Test Clients to check server implementations manually._
 - [OPC UA Vulnerability Scanner - OpalOPC](https://opalopc.com/) - A vulnerability scanner for OPC UA applications. [GPL-3.0]
 - [opcilloscope](https://github.com/SquareWaveSystems/opcilloscope) - Lightweight, cross-platform terminal-based OPC UA client with real-time oscilloscope view. Keyboard and mouse friendly. [MIT]
 - [Voltrus OPC UA Explorer](https://github.com/VoltrusID/voltrus-explorers/tree/main/apps/opcua-explorer) - macOS client to browse, read, subscribe, trend and write, plus a local OPC UA server with device templates. [GPL-3.0]
+- [Omniflow Explorer](https://omniflow.free) - Desktop OPC UA and OPC DA client for Windows and Linux that also reads and writes Siemens S7-1200/1500, Allen-Bradley ControlLogix, FANUC CNCs (FOCAS) and Modbus TCP devices. [Freeware]
 
 ### Modelling Tools
 
