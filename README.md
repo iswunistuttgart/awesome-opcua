@@ -329,6 +329,8 @@ coming soon
 
 ## Tutorials
 
+- [Alarm field selection with asyncua](https://github.com/freezweb/maschinenmeldungen-lernen/tree/c04e5daf63e434ec758e1b99c759a53c061eef12/opc-ua-alarm-filter) - Python example with a local synthetic OPC UA server, explicit field selection and a loopback test; no production connection.
+
 - `depublished` ~~[From modelling to execution – OPC UA Information Model Tutorial](https://opcua.rocks/from-modelling-to-execution-opc-ua-information-model-tutorial/) - Complete walkthrough from creating a custom OPC UA information model, compiling this model into an OPC UA `NodeSet2.xml` file, and then using the `open62541` OPC UA stack to create a running OPC UA server.~~
 - `depublished` ~~[Visualizing OPC UA Information Model using Graphviz](https://opcua.rocks/visualizing-opc-ua-information-model-using-graphviz/) - Tutorial on how to use Graphviz to visualize OPC UA Information Models.~~
 - (WIP) [OPC UA Tutorials](https://github.com/AndreasHeine/opcua-tutorial) - Tutorial for [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio)
