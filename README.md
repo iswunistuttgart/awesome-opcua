@@ -329,6 +329,7 @@ coming soon
 
 ## Tutorials
 
+- [OPC UA event recovery lab](https://github.com/freezweb/maschinenmeldungen-lernen/tree/68d176f21fd21bf2299be186fd342ac71818850c/opcua-event-recovery-lab) - Local Node-OPCUA exercise that restarts a loopback server, recreates a subscription and checks receipt of a second synthetic event. Created by Anesda Nord.
 - `depublished` ~~[From modelling to execution – OPC UA Information Model Tutorial](https://opcua.rocks/from-modelling-to-execution-opc-ua-information-model-tutorial/) - Complete walkthrough from creating a custom OPC UA information model, compiling this model into an OPC UA `NodeSet2.xml` file, and then using the `open62541` OPC UA stack to create a running OPC UA server.~~
 - `depublished` ~~[Visualizing OPC UA Information Model using Graphviz](https://opcua.rocks/visualizing-opc-ua-information-model-using-graphviz/) - Tutorial on how to use Graphviz to visualize OPC UA Information Models.~~
 - (WIP) [OPC UA Tutorials](https://github.com/AndreasHeine/opcua-tutorial) - Tutorial for [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio)
